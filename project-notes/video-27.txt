@@ -1,0 +1,16 @@
+create and edit client/src/components/CartItem.jsx
+create and edit client/src/pages/PlaceOrder.jsx // https://tailblocks.cc/
+
+15:17:
+edit client/src/pages/PlaceOrder.jsx // add CartItem.jsx and price calculator
+
+24:09:
+create and edit client/src/pages/PlaceOrder.jsx {
+    add contact tailblock // https://tailblocks.cc/ ,
+    edit contact html for shipping adress,
+    add useState shipping adress
+} 
+
+33:07
+npm i @paypal/react-paypal-js // install in client // https://www.npmjs.com/package/@paypal/react-paypal-js
+

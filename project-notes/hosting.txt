@@ -1,0 +1,2 @@
+add api/vercel.json
+add client/vercel.json

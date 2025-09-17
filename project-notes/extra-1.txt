@@ -1,0 +1,2 @@
+add client/src/pages/OrderConfirm.jsx
+npm i react-confetti // https://www.npmjs.com/package/react-confetti

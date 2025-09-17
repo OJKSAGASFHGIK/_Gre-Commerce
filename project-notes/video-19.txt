@@ -1,0 +1,2 @@
+edit client/src/components/Products.jsx
+edit client/src/pages/ProductDetail.jsx

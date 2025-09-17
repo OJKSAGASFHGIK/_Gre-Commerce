@@ -1,0 +1,4 @@
+create and edit client/src/Redux/Constants/Cart.js // Cons
+create and edit client/src/Redux/Reducers/Cart.js
+create and edit client/src/Redux/Actions/Cart.js
+edit client/src/Redux/store.js // add reducer

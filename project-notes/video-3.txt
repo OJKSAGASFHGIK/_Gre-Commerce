@@ -1,0 +1,2 @@
+=== api\data\Products.js ===
+https://github.com/usaikoo/node-react-shop/blob/main/api/data/Products.js#L1

@@ -1,0 +1,6 @@
+npm create vite@latest client -- --template react
+cd client
+npm install -D tailwindcss @tailwindcss/vite postcss autoprefixer
+npm install flowbite flowbite-react
+
+See this after: https://tailwindcss.com/docs/installation/using-vite

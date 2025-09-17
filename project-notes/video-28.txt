@@ -1,0 +1,18 @@
+edit api/index.js // app.use paypal
+edit client/src/pages/PlaceOrder.jsx {
+    add clientID useState,
+    add const getPaypalClientID,
+    clientID front-end condition,
+}
+
+add and edit client/src/Redux/Constants/Order.js
+
+add and edit client/src/Redux/Reducers/Order.js
+add and edit client/src/Redux/Actions/Order.js
+
+29:34
+import order.js (all of them) to the store
+edit client/src/pages/PlaceOrder.jsx {
+    add dispatch,
+    add successPaymentHandler
+}

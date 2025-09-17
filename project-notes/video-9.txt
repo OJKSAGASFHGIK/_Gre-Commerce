@@ -1,0 +1,7 @@
+library used: jsonwebtoken
+
+create tokenGenerate.js
+edit routes/User.js
+postman
+create middleware/Auth.js
+postman

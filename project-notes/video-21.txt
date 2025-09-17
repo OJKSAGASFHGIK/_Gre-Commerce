@@ -1,0 +1,4 @@
+edit client/src/Redux/Actions/User.js // I already did it by git
+edit client/src/pages/auth/Register.jsx
+edit client/src/Redux/store.js // add login and register to rootReducer
+edit client/src/App.jsx // navigate and Register

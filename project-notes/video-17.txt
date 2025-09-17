@@ -1,0 +1,50 @@
+https://www.npmjs.com/package/react-reduce
+https://www.npmjs.com/package/redux-persist
+https://www.npmjs.com/package/redux
+npm i react-reduce
+npm i redux-persist
+npm i redux
+
+create and edit client/src/Redux/store.js    
+create client/src/Redux/Actions
+create client/src/Redux/Reducers
+create client/src/Redux/Constants/BASE_URL.js
+create client/src/Redux/Constants/Product.js
+
+11:28
+edit client/src/Redux/Constants/Product.js
+create and edit create client/src/Redux/Reducers/Product.js
+edit client/src/Redux/Constants/BASE_URL.js
+
+22:47
+create and edit client/src/Redux/Actions/Product.js
+
+32:50
+https://www.npmjs.com/package/redux-thunk
+npm i redux-thunk
+
+edit client/src/Redux/store.js
+
+36:53
+https://www.npmjs.com/package/react-redux
+https://www.npmjs.com/package/cors
+npm i react-redux
+npm install axios
+
+edit client/src/components/Products.jsx
+
+47:22
+https://www.npmjs.com/package/cors
+npm i cors // cd api
+
+edit client/src/main.jsx
+edit client/src/App.jsx
+edit client/src/Redux/Reducers/Product.js
+fix client/src/Redux/Reducers/Product.js // remove import api and check variables
+create and edit client/src/pages/Home.jsx
+
+fix client/src/components/Products.jsx
+edit client/src/pages/ProductDetail.jsx
+fix client/src/Redux/store.js // add redux thunk
+
+edit api/index.js // add cors

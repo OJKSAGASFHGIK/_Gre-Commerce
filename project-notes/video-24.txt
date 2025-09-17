@@ -1,0 +1,2 @@
+edit client/src/pages/ProductDetail.jsx // add quantity, add cart action
+edit client/src/Layouts/Navbar.jsx // add cart button

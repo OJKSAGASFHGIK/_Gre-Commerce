@@ -1,0 +1,9 @@
+create and edit client/src/pages/Checkout.jsx /*
+    npm i @headlessui/react // https://www.npmjs.com/package/@headlessui/react
+    add https://tailwindcss.com/plus/ui-blocks/ecommerce/components/shopping-carts
+*/ 
+edit client/src/App.jsx // add checkout route
+edit client/src/Layouts/Navbar.jsx /*
+    add setOpen
+    add Checkout.jsx
+*/

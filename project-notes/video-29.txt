@@ -1,0 +1,9 @@
+https://www.svgrepo.com/svg/510246/store // add automatic user name to login too
+
+https://flowbite.com/blocks/e-commerce/orders-overview/
+add client/src/pages/OrderHistory.jsx // add to router (App.jsx), search for moment
+add client/src/components/Dropdown.jsx // add <Link> to order-history
+
+https://flowbite.com/docs/components/spinner/
+
+https://www.youtube.com/watch?v=XCNRCNdKNQE&list=PLRQ1njZomKvF9Xewm0BRR1M-DLE-joGeQ&index=30

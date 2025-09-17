@@ -1,0 +1,29 @@
+=== terminal ===
+npm install bcryptjs dotenv express express-async-handler jsonwebtoken mongoose morgan concurrently nodemon
+
+=== package.json ===
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "server": "nodemon index.js"
+  },
+
+=== index.js ===
+const express = require("express");
+const app = express();
+
+const dotenv = require("dotenv");
+dotenv.config();
+
+const PORT = process.env.PORT;
+// test route
+app.get("/", (req, res) => {
+    res.send("App is running");
+});
+
+app.listen(PORT || 9000, ()=>{
+    console.log(`Server listening on port ${PORT}`)
+})
+
+=== .env ===
+PORT = 3000

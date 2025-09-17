@@ -1,0 +1,8 @@
+create client/src/pages/auth/Login.jsx // take a template
+create client/src/pages/auth/Register.jsx // take a template
+edit client/src/App.jsx // add that routes ^^
+
+8:57
+create and edit client/src/Redux/Constants/User.js
+create and edit client/src/Redux/Reducers/User.js
+create and edit client/src/Redux/Actions/User.js
