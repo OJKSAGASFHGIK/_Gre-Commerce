@@ -5,7 +5,7 @@ import {
 
     CART_SAVE_SHIPPING_ADRESS,
     SAVE_PAYMENT_METHOD
-} from "../constants/cart";
+} from "../Constants/Cart";
 
 import { BASE_URL } from "../Constants/BASE_URL";
 
